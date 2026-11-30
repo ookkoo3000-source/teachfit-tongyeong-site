@@ -6,9 +6,16 @@
   <description>통영 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://tongyeong.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 27 Nov 2026 09:10:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>동원고등학교 학부모님이 묻는 영어 모의고사, 마지막 지문까지 시간이 모자라는 아이</title>
+    <link>https://tongyeong.slovrest.com/blog/tongyeong-dongwon-hs-yeongeo-moeuigosa-sigan-bujok.html</link>
+    <guid>https://tongyeong.slovrest.com/blog/tongyeong-dongwon-hs-yeongeo-moeuigosa-sigan-bujok.html</guid>
+    <description>영어 모의고사에서 마지막 몇 문제를 풀지 못하고 시간이 끝나는 고등학생이 많아요. 동원고등학교 학생처럼 영어 시험 시간이 모자라는 아이가 원인을 나눠 보고 풀이 순서를 정하는 방법을 정리했어요.</description>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>충렬여자고등학교 학부모님이 묻는 국어 문학 작품 해설을 통째로 외우는 공부, 괜찮을까요</title>
     <link>https://tongyeong.slovrest.com/blog/tongyeong-chungnyeol-ghs-munhak-haeseol-oegugi.html</link>
