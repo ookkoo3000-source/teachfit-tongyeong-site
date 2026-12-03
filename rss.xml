@@ -6,9 +6,16 @@
   <description>통영 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://tongyeong.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:10:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>원평초등학교 학부모님이 묻는, 받침 있는 글자를 자주 틀리게 쓰는 아이</title>
+    <link>https://tongyeong.slovrest.com/blog/tongyeong-wonpyeong-es-batchim-geulja-jaju-teullinda.html</link>
+    <guid>https://tongyeong.slovrest.com/blog/tongyeong-wonpyeong-es-batchim-geulja-jaju-teullinda.html</guid>
+    <description>소리 나는 대로 쓰다 보니 받침 있는 글자를 자꾸 틀리게 쓰는 아이가 많아요. 원평초등학교 학생이 받침을 정확히 쓰는 연습법을 정리했어요.</description>
+    <pubDate>Thu, 03 Dec 2026 09:10:00 +0900</pubDate>
+  </item>
   <item>
     <title>한려초등학교 학부모님이 묻는 3÷4가 왜 3/4인지 이해 못 하는 아이</title>
     <link>https://tongyeong.slovrest.com/blog/tongyeong-hallyeo-es-bunsu-wa-nanutsem-gwangye.html</link>
